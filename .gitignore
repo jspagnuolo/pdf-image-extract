@@ -1,0 +1,29 @@
+# Source PDFs — never commit
+*.pdf
+
+# Extraction outputs
+**/mutool-out*/
+**/images/
+**/output/
+**/img-*.jpg
+**/img-*.png
+**/img-*.jb2*
+**/image-*.jpg
+**/image-*.png
+**/image-*.pam
+**/page-*.png
+**/page-*.jpg
+**/font-*.ttf
+**/font-*.cff
+**/font-*.cid
+
+# macOS
+.DS_Store
+
+# Local working content (not part of the docs repo)
+Screenshot-*.jpg
+Screenshot-*.png
+photos from Jason Tsou/
+YAJUN ZHUANG INTERVIEW/
+liu siu hung/
+yang-jwing/
